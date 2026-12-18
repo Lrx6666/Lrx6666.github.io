@@ -4,9 +4,9 @@
 
 # Site
 title: jzys 的博客
-subtitle: ''
-description: ''
-keywords:
+subtitle: 记录学习与生活
+description: jzys 的个人博客，记录学习、技术与生活。
+keywords: Hexo, 博客, jzys
 author: jzys
 language: zh-CN
 timezone: Asia/Shanghai
@@ -96,7 +96,7 @@ ignore:
 # Extensions
 ## Plugins: https://hexo.io/plugins/
 ## Themes: https://hexo.io/themes/
-theme: landscape
+theme: butterfly
 
 # Deployment
 ## Docs: https://hexo.io/docs/one-command-deployment

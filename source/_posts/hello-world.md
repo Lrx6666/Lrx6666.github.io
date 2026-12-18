@@ -1,38 +1,22 @@
 ---
-title: Hello World
+title: 欢迎来到我的博客
+date: 2026-12-18 16:10:00
+tags:
+  - Hexo
+  - 博客
+categories:
+  - 生活
 ---
-Welcome to [Hexo](https://hexo.io/)! This is your very first post. Check [documentation](https://hexo.io/docs/) for more info. If you get any problems when using Hexo, you can find the answer in [troubleshooting](https://hexo.io/docs/troubleshooting.html) or you can ask me on [GitHub](https://github.com/hexojs/hexo/issues).
 
-## Quick Start
+你好，欢迎来到 **jzys 的博客** 👋
 
-### Create a new post
+这是我用 [Hexo](https://hexo.io/zh-cn/) 搭建的个人博客。之后我会在这里记录学习笔记、技术折腾和生活碎片。
 
-``` bash
-$ hexo new "My New Post"
-```
+## 从这里开始
 
-More info: [Writing](https://hexo.io/docs/writing.html)
+- 在首页可以看到最新文章
+- 顶部导航可以去 **归档**、**分类**、**标签** 和 **关于**
+- 右侧可以查看站点公告和最近的动态
+- 右上角可以切换浅色 / 深色模式
 
-### Run server
-
-``` bash
-$ hexo server
-```
-
-More info: [Server](https://hexo.io/docs/server.html)
-
-### Generate static files
-
-``` bash
-$ hexo generate
-```
-
-More info: [Generating](https://hexo.io/docs/generating.html)
-
-### Deploy to remote sites
-
-``` bash
-$ hexo deploy
-```
-
-More info: [Deployment](https://hexo.io/docs/one-command-deployment.html)
+感谢你的访问，也欢迎到我的 [GitHub](https://github.com/Lrx6666) 交流。
